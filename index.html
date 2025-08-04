@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unlock My Heart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+   
+  <div class="unlock-screen" id="unlockScreen">
+    <div class="lock" onclick="startSlideshow()">🔒</div>
+    <h2>Tap to Unlock My Heart</h2>
+  </div>
+
+  <div class="slideshow hidden" id="slideshow">
+    <div class="photo-card-container" id="photoContainer">
+      <div class="photo-card">
+        <img id="photo" src="images/photo1.jpg.png" alt="Memory 1">
+        <p id="caption">You're the smile I never want to lose.</p>
+      </div>
+    </div>
+    <button onclick="nextSlide()">Next 💖</button>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
